@@ -1,0 +1,271 @@
+/* ============================================================
+   HOME PAGE STYLES — Minimal Editorial Redesign
+   ============================================================ */
+
+.home-hero {
+  padding-top: calc(64px + var(--space-10));
+  padding-bottom: var(--space-10);
+  border-bottom: 1px solid var(--line-light);
+}
+
+.home-hero__inner {
+  display: grid;
+  grid-template-columns: 1.3fr 0.8fr;
+  gap: var(--space-10);
+  align-items: center;
+}
+
+.home-hero__name {
+  color: var(--ink-primary);
+  font-size: clamp(2.0rem, 4vw, 3.4rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.home-hero__name-br-mobile {
+  display: none;
+}
+
+.home-hero__subtitle {
+  font-family: var(--font-sans);
+  font-size: var(--fs-heading-md);
+  font-weight: var(--fw-semibold);
+}
+
+.home-hero__focus {
+  max-width: 640px;
+}
+
+.home-hero__affiliation {
+  padding-left: var(--space-3);
+  border-left: 2px solid var(--accent-copper);
+}
+
+.home-hero__ctas {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.home-hero__photo-mobile-slot {
+  display: none;
+}
+
+/* ── Hero Editorial Portrait Frame ── */
+
+.hero-portrait-frame {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-2);
+  overflow: hidden;
+}
+
+/* ── Home Research Snapshot ── */
+
+.home-research-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.home-pub-card {
+  padding: var(--space-5);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: border-color var(--transition-fast);
+}
+
+.home-pub-card:hover {
+  border-color: var(--accent-primary);
+}
+
+.home-pub-card h3 a {
+  color: var(--ink-primary);
+  text-decoration: none;
+  font-family: var(--font-serif);
+}
+
+.home-pub-card h3 a:hover {
+  color: var(--accent-primary);
+}
+
+.home-pub-card__links {
+  display: flex;
+  gap: var(--space-4);
+  align-items: center;
+}
+
+/* ── Home Education Card ── */
+
+.home-edu-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  padding: var(--space-5);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent-copper);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.home-edu-card__left {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+}
+
+.home-edu-card__logo {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-sm);
+}
+
+.home-edu-card__right {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+/* ── Home Experience Card with Left Logo Slot ── */
+
+.home-exp-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.home-exp-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  padding: var(--space-5);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: border-color var(--transition-fast);
+}
+
+.home-exp-card:hover {
+  border-color: var(--accent-primary);
+}
+
+.home-exp-card__logo-wrap {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+}
+
+.home-exp-card__logo {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-sm);
+}
+
+.home-exp-card__content {
+  flex-grow: 1;
+}
+
+.home-exp-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin-bottom: var(--space-1);
+  flex-wrap: wrap;
+}
+
+.home-closing-box {
+  padding: var(--space-8);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent-primary);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  max-width: 860px;
+}
+
+@media (max-width: 1024px) {
+  .home-hero__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+
+  .home-hero__photo-area {
+    display: none;
+  }
+
+  .home-hero__photo-mobile-slot {
+    display: block;
+    margin-bottom: var(--space-6);
+  }
+
+  .hero-portrait-frame {
+    max-width: 260px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-hero {
+    padding-top: calc(64px + var(--space-6));
+    padding-bottom: var(--space-6);
+  }
+
+  .home-hero__name {
+    font-size: 1.85rem;
+    line-height: 1.2;
+  }
+
+  .home-hero__name-br-mobile {
+    display: inline;
+  }
+
+  .home-hero__subtitle {
+    font-size: 1.05rem;
+  }
+
+  .home-hero__ctas {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .home-hero__ctas .btn {
+    width: 100%;
+  }
+
+  .home-edu-card,
+  .home-exp-card {
+    flex-direction: row;
+    gap: var(--space-3);
+    padding: var(--space-4);
+  }
+
+  .home-pub-card {
+    padding: var(--space-4);
+  }
+
+  .home-edu-card__left,
+  .home-exp-card__logo-wrap {
+    width: 44px;
+    height: 44px;
+  }
+
+  .home-edu-card__logo,
+  .home-exp-card__logo {
+    width: 44px;
+    height: 44px;
+  }
+
+  .home-closing-box {
+    padding: var(--space-5);
+  }
+}
+

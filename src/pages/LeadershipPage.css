@@ -1,0 +1,234 @@
+/* ============================================================
+   LEADERSHIP PAGE STYLES — Featured Hero + Secondary Grid
+   ============================================================ */
+
+.lead-hero {
+  padding-top: calc(64px + var(--space-10));
+  padding-bottom: var(--space-6);
+  border-bottom: 1px solid var(--line-light);
+}
+
+.lead-hero__header {
+  max-width: 760px;
+}
+
+/* ── Primary Featured Card (VMEDHA Hero) ── */
+
+.lead-featured-card {
+  position: relative;
+  width: 100%;
+  min-height: 460px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--line);
+  background-color: var(--surface-invert);
+}
+
+.lead-featured-card__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.lead-featured-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.lead-featured-card:hover .lead-featured-card__img {
+  transform: scale(1.03);
+}
+
+.lead-featured-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(18, 23, 26, 0.4) 0%,
+    rgba(18, 23, 26, 0.85) 55%,
+    rgba(18, 23, 26, 0.96) 100%
+  );
+}
+
+.lead-featured-card__content {
+  position: relative;
+  z-index: 2;
+  padding: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 460px;
+  box-sizing: border-box;
+  color: var(--ink-invert);
+}
+
+.text-invert {
+  color: #F8F6F0 !important;
+}
+
+.lead-badge {
+  display: inline-block;
+  align-self: flex-start;
+  padding: var(--space-1) var(--space-3);
+  background-color: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  border-radius: var(--radius-sm);
+  color: #F8F6F0;
+}
+
+.lead-featured-card__desc {
+  max-width: 760px;
+  line-height: var(--lh-relaxed);
+  opacity: 0.95;
+}
+
+.lead-featured-card__bullets {
+  padding-left: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  opacity: 0.92;
+}
+
+/* ── Secondary Roles Grid (3 Cards in Sequence) ── */
+
+.lead-secondary-header {
+  margin-top: var(--space-10);
+}
+
+.lead-secondary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+
+.lead-secondary-card {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--line);
+  background-color: var(--surface-invert);
+  transition: transform var(--transition-normal), border-color var(--transition-fast);
+}
+
+.lead-secondary-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-primary);
+}
+
+.lead-secondary-card__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.lead-secondary-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 500ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.lead-secondary-card:hover .lead-secondary-card__img {
+  transform: scale(1.05);
+}
+
+.lead-secondary-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(18, 23, 26, 0.35) 0%,
+    rgba(18, 23, 26, 0.85) 60%,
+    rgba(18, 23, 26, 0.96) 100%
+  );
+}
+
+.lead-secondary-card__content {
+  position: relative;
+  z-index: 2;
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: 100%;
+  min-height: 320px;
+  box-sizing: border-box;
+}
+
+.lead-secondary-card__desc {
+  line-height: var(--lh-normal);
+}
+
+.lead-compact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--accent-copper);
+  font-weight: var(--fw-semibold);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+  align-self: flex-start;
+}
+
+.lead-compact-link:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
+
+@media (max-width: 960px) {
+  .lead-secondary-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+  }
+}
+
+@media (max-width: 600px) {
+  .lead-featured-card {
+    min-height: 280px;
+  }
+
+  .lead-featured-card__content {
+    padding: var(--space-5);
+    min-height: 280px;
+  }
+
+  .lead-secondary-card {
+    min-height: 200px;
+  }
+
+  .lead-secondary-card__content {
+    min-height: 200px;
+    padding: var(--space-4);
+  }
+}
+
+@media (max-width: 430px) {
+  .lead-featured-card {
+    min-height: 250px;
+  }
+
+  .lead-featured-card__content {
+    padding: var(--space-4);
+    min-height: 250px;
+  }
+
+  .lead-secondary-card {
+    min-height: 180px;
+  }
+
+  .lead-secondary-card__content {
+    min-height: 180px;
+    padding: var(--space-3);
+  }
+}
+
+

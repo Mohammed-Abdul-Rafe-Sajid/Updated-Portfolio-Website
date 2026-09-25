@@ -1,0 +1,15 @@
+/* ============================================================
+   APP LAYOUT STYLES
+   ============================================================ */
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-base);
+  color: var(--ink-primary);
+}
+
+.app-main {
+  flex: 1;
+}

@@ -1,0 +1,116 @@
+/* ============================================================
+   PROJECTS PAGE STYLES — Sibling Section Hierarchy
+   ============================================================ */
+
+.proj-hero {
+  padding-top: calc(68px + var(--space-12));
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--line-light);
+}
+
+.proj-hero__header {
+  max-width: 760px;
+}
+
+.margin-bottom-16 {
+  margin-bottom: var(--space-16);
+}
+
+.projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.proj-entry-card {
+  padding: var(--space-6);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.proj-entry-card:hover {
+  border-color: var(--accent-primary);
+  transform: translateY(-2px);
+}
+
+.proj-entry-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-2);
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.proj-entry-card__links {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.proj-entry-card__bullets {
+  padding-left: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+/* ── Certifications Sibling Grid ── */
+
+.certs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+}
+
+.cert-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: var(--space-5);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: border-color var(--transition-fast);
+  position: relative;
+  min-height: 110px;
+}
+
+.cert-card:hover {
+  border-color: var(--accent-primary);
+}
+
+.cert-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.cert-card__title {
+  font-size: var(--fs-body-md);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
+  padding-right: var(--space-2);
+}
+
+.cert-card__verify-link {
+  font-size: var(--fs-caption);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+@media (max-width: 992px) {
+  .certs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .certs-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,22 @@
+/* ============================================================
+   PUBLICATION DETAIL PAGE STYLES — Lightweight
+   ============================================================ */
+
+.pub-detail-hero {
+  padding-top: calc(68px + var(--space-12));
+}
+
+.pub-detail-summary-card {
+  padding: var(--space-6);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent-primary);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.pub-detail-links {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}

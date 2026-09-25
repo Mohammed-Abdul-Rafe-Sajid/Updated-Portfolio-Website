@@ -1,0 +1,89 @@
+/* ============================================================
+   MARGIN NOTE
+   Desktop: 240px rail beside content
+   Mobile (below 1024px): inline collapsible
+   ============================================================ */
+
+.margin-note--desktop {
+  display: block;
+}
+
+.margin-note--mobile {
+  display: none;
+}
+
+.margin-note__header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+  color: var(--ink-tertiary);
+}
+
+.margin-note__toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  background-color: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--ink-tertiary);
+  cursor: pointer;
+  text-align: left;
+  transition: border-color var(--duration-fast) var(--ease-out);
+}
+
+.margin-note__toggle:hover {
+  border-color: var(--ink-secondary);
+}
+
+.margin-note__chevron {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: var(--text-body);
+}
+
+.margin-note__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: 0;
+}
+
+.margin-note--mobile .margin-note__list {
+  margin-top: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background-color: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-top: none;
+  border-radius: 0 0 var(--radius) var(--radius);
+}
+
+.margin-note__item {
+  position: relative;
+  padding-left: var(--space-3);
+}
+
+.margin-note__item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 4px;
+  height: 4px;
+  background-color: var(--ink-tertiary);
+  border-radius: 50%;
+}
+
+@media (max-width: 1023px) {
+  .margin-note--desktop {
+    display: none;
+  }
+
+  .margin-note--mobile {
+    display: block;
+    margin-top: var(--space-6);
+  }
+}

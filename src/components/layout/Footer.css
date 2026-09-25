@@ -1,0 +1,60 @@
+/* ============================================================
+   FOOTER STYLES — Minimal Architecture
+   ============================================================ */
+
+.footer {
+  background-color: var(--surface-subtle);
+  border-top: 1px solid var(--line);
+  padding: var(--space-10) 0 var(--space-8);
+  margin-top: var(--space-16);
+}
+
+.footer__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+  gap: var(--space-6);
+}
+
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.footer__name {
+  color: var(--ink-primary);
+}
+
+.footer__social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.footer__social-link {
+  font-family: var(--font-sans);
+  font-weight: var(--fw-medium);
+  color: var(--ink-secondary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.footer__social-link:hover {
+  color: var(--accent-primary);
+  text-decoration: underline;
+}
+
+.footer__bottom {
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--line-light);
+}
+
+@media (max-width: 768px) {
+  .footer__top {
+    flex-direction: column;
+  }
+}
+

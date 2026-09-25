@@ -1,0 +1,149 @@
+/* ============================================================
+   AWARDS PAGE STYLES — Continuous Marquee Infinite Auto-Scroll
+   ============================================================ */
+
+.awards-hero {
+  padding-top: calc(64px + var(--space-10));
+  padding-bottom: var(--space-6);
+  border-bottom: 1px solid var(--line-light);
+}
+
+.awards-hero__header {
+  max-width: 760px;
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+/* ── Seamless Marquee Auto-Scroll Container & Tracks ── */
+
+.awards-marquee-container {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  mask-image: linear-gradient(to right, transparent, black 4%, black 96%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 4%, black 96%, transparent);
+  padding: var(--space-2) 0;
+}
+
+.awards-marquee-track {
+  display: flex;
+  gap: var(--space-5);
+  width: max-content;
+  will-change: transform;
+}
+
+.awards-marquee-track--academic {
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.awards-marquee-track--mun-1 {
+  animation: marqueeScroll 45s linear infinite;
+}
+
+.awards-marquee-track--mun-2 {
+  animation: marqueeScroll 50s linear infinite reverse;
+}
+
+.awards-marquee-container:hover .awards-marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* ── Marquee Award Card Geometry (3 per row visible on desktop) ── */
+
+.award-card-marquee {
+  width: 350px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.award-card-marquee:hover {
+  border-color: var(--accent-primary);
+  transform: translateY(-3px);
+}
+
+.award-card-marquee__image-area {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background-color: var(--bg-raised);
+}
+
+.award-card-marquee__body {
+  padding: var(--space-4) var(--space-5);
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.award-card-marquee__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.award-card-marquee__title {
+  font-size: var(--fs-body-md);
+  line-height: var(--lh-snug);
+}
+
+@media (max-width: 768px) {
+  .awards-marquee-track {
+    gap: var(--space-3);
+  }
+
+  .award-card-marquee {
+    width: clamp(210px, 64vw, 265px);
+    border-radius: var(--radius-sm);
+  }
+
+  .award-card-marquee__body {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .award-card-marquee__title {
+    font-size: var(--fs-body-sm);
+  }
+
+  .awards-marquee-track--academic {
+    animation-duration: 26s;
+  }
+
+  .awards-marquee-track--mun-1 {
+    animation-duration: 34s;
+  }
+
+  .awards-marquee-track--mun-2 {
+    animation-duration: 38s;
+  }
+}
+
+@media (max-width: 430px) {
+  .award-card-marquee {
+    width: clamp(195px, 60vw, 235px);
+  }
+
+  .award-card-marquee__body {
+    padding: 0.65rem 0.75rem;
+  }
+}
+
+
