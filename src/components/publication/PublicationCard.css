@@ -38,7 +38,7 @@
 
 .pub-status-bold {
   font-weight: var(--fw-bold);
-  color: var(--accent-primary);
+  color: #dc2626; /* Red font color for Accepted / Published */
 }
 
 .pub-author-bold {

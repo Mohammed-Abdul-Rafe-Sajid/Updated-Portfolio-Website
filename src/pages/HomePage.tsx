@@ -107,7 +107,7 @@ export default function HomePage() {
               <ScrollReveal key={pub.id} delay={idx * 0.05}>
                 <div className="home-pub-card">
                   <div className="home-pub-card__meta text-mono text-caption margin-bottom-2">
-                    <strong className="text-accent">{pub.status}</strong> · {pub.venueStatus}
+                    <strong className="pub-status-red">{pub.status}</strong> · {pub.venueStatus}
                   </div>
                   <h3 className="heading-sm text-primary margin-bottom-2">
                     <Link to={`/research/${pub.id}`}>"{pub.title}"</Link>

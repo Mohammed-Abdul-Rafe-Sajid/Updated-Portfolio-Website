@@ -193,6 +193,7 @@ body {
 .text-tertiary { color: var(--ink-tertiary); }
 .text-accent { color: var(--accent-primary); }
 .text-copper { color: var(--accent-copper); }
+.pub-status-red { color: #dc2626 !important; font-weight: var(--fw-bold); }
 
 .bg-surface-subtle { background-color: var(--surface-subtle); }
 

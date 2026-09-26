@@ -30,7 +30,9 @@ export default function PublicationDetailPage() {
 
             <div className="pub-detail-meta margin-bottom-3">
               <Tag>{p.researchArea}</Tag>
-              <span className="text-mono text-caption text-secondary">{p.venueStatus}</span>
+              <span className="text-mono text-caption text-secondary">
+                <strong className="pub-status-red">{p.status}</strong> · {p.venueStatus}
+              </span>
             </div>
 
             <h1 className="display-md text-primary margin-bottom-4">{p.title}</h1>
