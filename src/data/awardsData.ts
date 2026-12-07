@@ -12,6 +12,15 @@ export const academicAwards: AwardEntry[] = [
     isPlaceholder: true,
   },
   {
+    id: 'acad-award-best-paper',
+    title: 'Best Paper Award',
+    category: 'academic',
+    org: 'IEEE ICCMM-26',
+    date: '2026',
+    description:
+      'Best Paper Award for “Fairness Under Distribution Shift: An Empirical Cross-Model Analysis on Tabular Benchmarks” – IEEE ICCMM-26, 2026.',
+  },
+  {
     id: 'acad-award-1',
     title: 'Academic Excellence Award',
     category: 'academic',
@@ -23,11 +32,11 @@ export const academicAwards: AwardEntry[] = [
   },
   {
     id: 'acad-award-2',
-    title: 'Best Technical Paper Presentation Award',
+    title: 'First Place – SUDHEE 2026',
     category: 'academic',
     org: 'Tecstasy National Technical Fest — SUDHEE 2026',
     date: '2026',
-    description: '1st Prize for research presentation for LLM reasoning on String Rewriting Puzzles.',
+    description: '1st place, Technical Paper Presentation, for research on LLM Reasoning on String Rewriting Puzzles.',
     image: '/images/Awards_2.jpeg',
     isPlaceholder: true,
   },

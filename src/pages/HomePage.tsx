@@ -8,9 +8,14 @@ import ExternalLink from '../components/shared/ExternalLink';
 import './HomePage.css';
 
 // Show exactly THREE research papers on Home page
-const homeResearch = publications.filter((p) =>
-  ['llm-reasoning-string-rewriting', 'fairness-distribution-shift', 'tracer'].includes(p.id)
-);
+const featuredResearchIds = [
+  'llm-reasoning-string-rewriting',
+  'tracer',
+  'fairness-distribution-shift',
+];
+const homeResearch = featuredResearchIds
+  .map((id) => publications.find((p) => p.id === id))
+  .filter((p): p is NonNullable<typeof p> => Boolean(p));
 
 // Show only main CBIT degree on Home page
 const cbitEducation = education.find((e) => e.id === 'cbit') || education[0];
