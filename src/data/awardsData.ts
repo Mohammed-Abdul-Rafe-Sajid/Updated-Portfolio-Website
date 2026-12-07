@@ -19,6 +19,8 @@ export const academicAwards: AwardEntry[] = [
     date: '2026',
     description:
       'Best Paper Award for “Fairness Under Distribution Shift: An Empirical Cross-Model Analysis on Tabular Benchmarks” – IEEE ICCMM-26, 2026.',
+    image: '/images/Awards_22.jpg',
+    isPlaceholder: true,
   },
   {
     id: 'acad-award-1',
@@ -68,6 +70,8 @@ export const academicAwards: AwardEntry[] = [
     org: 'AWS x IEEE SMC MJCET',
     date: '2025',
     description: 'Reached finals of the datathon building ML solution in FinTech domain',
+    image: '/images/Awards_5.jpeg',
+    isPlaceholder: true,
   },
 ];
 

@@ -18,7 +18,7 @@ export const researchInterests: string[] = [
   'Robust & Interpretable AI',
   'Multi-Agent Systems',
   'Computer Vision',
-  'AI Security',
+  'AI Safety',
 ];
 
 export const researchStatement =
